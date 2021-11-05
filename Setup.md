@@ -27,6 +27,4 @@ Start the server and add args needed [ipSever, portServer, ipDatabase, portDatab
 
 # Client:
 
-Install the app on the device you want\
-Windows, Linux, MacOs => https://github.com/Adevenn/my_netia_client \
-Android, IOS => Play Store and App Store
+> https://github.com/Adevenn/my_netia_client/wiki/Setup
