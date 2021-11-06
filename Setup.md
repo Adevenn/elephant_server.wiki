@@ -10,7 +10,7 @@ I suggest to add a CRON task on each server to start the app when the server boo
 #  Database:
 
 Install PostgreSQL on your database server. https://www.postgresql.org/download/ \
-(Don't forget to setup users, port, security, etc...)
+(configure users, password, access, ...)\
 
 Once your server is ready, import config file from https://github.com/Adevenn/my_netia_server \
 https://www.postgresql.org/docs/9.1/backup-dump.html \
@@ -24,6 +24,9 @@ Once done, your database is ready to store your datas !
 
 Copy, paste the my_netia_server_OS.exe file from https://github.com/Adevenn/my_netia_server to your server.\
 Start the server and add args needed [ipSever, portServer, ipDatabase, portDatabase]
+
+And please, give hackers some stuff and secure your server ...\
+(add new user, delete pi user, auto updates, firewall with ufw, ...)
 
 # Client:
 
